@@ -36,7 +36,7 @@ class _AnimatedContainerWidgetState
               duration: const Duration(seconds: 1),
               curve: Curves.easeInOut,
               decoration: BoxDecoration(
-                color: Colors.blue,
+                color: Colors.pink,
                 borderRadius: BorderRadius.circular(15),
               ),
             ),
